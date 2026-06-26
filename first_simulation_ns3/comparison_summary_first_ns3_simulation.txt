@@ -1,0 +1,26 @@
+PEGASIS vs LEACH - ENERGY EFFICIENCY COMPARISON
+======================================================================
+
+PEGASIS Rounds: 43515
+LEACH Rounds: 43515
+PEGASIS Time (s): 49999.90
+LEACH Time (s): 49999.50
+PEGASIS Initial Energy (J): 199.74
+PEGASIS Final Energy (J): 198.35
+PEGASIS Energy Consumed (J): 1.39
+PEGASIS Efficiency (%): 99.3
+LEACH Initial Energy (J): 199.74
+LEACH Final Energy (J): 198.44
+LEACH Energy Consumed (J): 1.31
+LEACH Efficiency (%): 99.3
+PEGASIS Energy/Round (J): 0.000032
+LEACH Energy/Round (J): 0.000030
+PEGASIS Total Packets: 4351500
+LEACH Total Packets: 4351500
+PEGASIS Packets/Joule: 3132107.79
+LEACH Packets/Joule: 3324496.53
+PEGASIS Active Nodes: 100
+LEACH Active Nodes: 100
+
+WINNER: LEACH
+Energy Advantage: 0.0%
